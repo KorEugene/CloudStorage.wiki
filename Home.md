@@ -1,2 +1,2 @@
-# What is CloudStorage wiki?
+# What is CloudStorage?
 CloudStorage is a client-server application that helps you organize storage and access to files on a remote server. You can easily upload files of any size you want to keep to a remote server. If necessary, you can also easily upload the files you need to your local computer.
